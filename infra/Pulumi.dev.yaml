@@ -1,0 +1,5 @@
+config:
+  actaiq:appUrl: https://actaiq-dev.vercel.app
+  actaiq:betterAuthDomain: actaiq-dev.vercel.app
+  # actaiq:neonOrgId: set via `pulumi config set neonOrgId <org-id>`
+  # actaiq:prodStackRef: <org>/actaiq/prod

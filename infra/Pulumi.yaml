@@ -1,0 +1,17 @@
+name: actaiq
+description: Actaiq cloud infrastructure (Neon Postgres + Upstash Redis)
+runtime:
+  name: nodejs
+  options:
+    packagemanager: pnpm
+main: src/index.ts
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: typescript
+packages:
+  neon:
+    source: pulumi/pulumi/terraform-provider
+    version: 1.2.0
+    parameters:
+      - kislerdm/neon

@@ -1,0 +1,30 @@
+{
+  "name": "actaiq-infra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "preview": "pulumi preview",
+    "up": "pulumi up",
+    "destroy": "pulumi destroy",
+    "stack:init": "pulumi stack init"
+  },
+  "dependencies": {
+    "@pulumi/neon": "file:sdks/neon",
+    "@pulumi/pulumi": "^3.203.0",
+    "@upstash/pulumi": "^0.3.14"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  },
+  "packageManager": "pnpm@10.34.4",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@pulumi/neon",
+      "@upstash/pulumi",
+      "protobufjs"
+    ]
+  }
+}
